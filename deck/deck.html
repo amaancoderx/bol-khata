@@ -1,135 +1,171 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Bol Khata - Pitch deck - Code Rebels</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
 @page { size: 1280px 720px; margin: 0; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: #15201a; }
-.s { width: 1280px; height: 720px; padding: 56px 72px; page-break-after: always; position: relative; overflow: hidden; background: #fff; }
-.s.dark { background: #0f5132; color: #fff; }
-.k { font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: #198754; font-weight: 700; margin: 0 0 10px; }
-.dark .k { color: #9fe0bd; }
-h1 { font-size: 64px; margin: 0 0 14px; line-height: 1.05; }
-h2 { font-size: 40px; margin: 0 0 22px; line-height: 1.15; }
-p, li { font-size: 22px; line-height: 1.45; }
-ul { margin: 0; padding-left: 26px; } li { margin: 6px 0; }
-.q { font-size: 26px; background: #e9f5ee; border-left: 6px solid #198754; padding: 14px 20px; border-radius: 8px; margin: 14px 0; color: #15201a; }
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
-.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.box { border: 2px solid #dfe7e2; border-radius: 16px; padding: 18px 20px; }
-.box h3 { margin: 0 0 8px; font-size: 24px; } .box p, .box li { font-size: 19px; }
-.big { font-size: 54px; font-weight: 800; color: #198754; display: block; }
-table { border-collapse: collapse; width: 100%; font-size: 16px; } th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #dfe7e2; vertical-align: top; } th { background: #e9f5ee; }
-.foot { position: absolute; bottom: 24px; left: 72px; right: 72px; font-size: 15px; color: #5d6b63; display: flex; justify-content: space-between; }
-.dark .foot { color: #9fe0bd; }
+body { margin: 0; font-family: Geist, system-ui, sans-serif; color: #15171a; }
+.s { width: 1280px; height: 720px; padding: 54px 70px 0; page-break-after: always; position: relative; overflow: hidden; background: #f6f5f2; }
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #757b84; margin-bottom: 26px; }
+.brand { display: flex; gap: 10px; align-items: center; color: #15171a; font-weight: 600; font-size: 17px; }
+.brand b { width: 26px; height: 26px; border-radius: 7px; background: #c8553d; color: #fff; display: grid; place-items: center; font-size: 15px; }
+.k { font: 500 13px/1 "Geist Mono", monospace; letter-spacing: .1em; text-transform: uppercase; color: #c8553d; margin: 0 0 16px; }
+h1 { font: 400 92px/0.98 "Instrument Serif", serif; margin: 0 0 22px; letter-spacing: -0.01em; }
+h2 { font: 400 54px/1.05 "Instrument Serif", serif; margin: 0 0 22px; }
+em { color: #c8553d; }
+p, li { font-size: 19px; line-height: 1.5; color: #3d4248; margin: 0 0 10px; }
+.lead { font-size: 22px; color: #3d4248; max-width: 920px; }
+.q { font: 400 30px/1.3 "Instrument Serif", serif; color: #15171a; margin: 6px 0 12px; }
+.q s { color: #c0392b; } .q u { text-decoration: none; color: #1d5fd1; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.col h3 { font-size: 20px; margin: 0 0 6px; } .col p { font-size: 17px; }
+.n { font: 500 13px "Geist Mono", monospace; color: #c8553d; display: block; margin-bottom: 6px; }
+.stat b { font: 400 58px/1 "Instrument Serif", serif; display: block; }
+.stat b em { font-style: normal; }
+.stat span { font-size: 15px; color: #757b84; line-height: 1.4; display: block; margin-top: 6px; }
+.rule { border-top: 1px solid #e6e3dd; margin: 26px 0 22px; }
+.chips { display: flex; gap: 10px; margin: 6px 0 26px; }
+.chip { border: 1px solid #e6e3dd; background: #fff; border-radius: 8px; padding: 8px 14px; font-size: 15px; font-weight: 500; }
+.chip.red { background: #c8553d; color: #fff; border-color: #c8553d; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; } th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e6e3dd; vertical-align: top; color: #3d4248; } th { font: 500 12px "Geist Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #757b84; }
+td b { color: #15171a; }
+.foot { position: absolute; bottom: 22px; left: 70px; right: 70px; font-size: 13px; color: #757b84; display: flex; justify-content: space-between; }
+.shot { width: 300px; border-radius: 18px; box-shadow: 0 18px 50px rgba(21,23,26,.12); border: 1px solid #e6e3dd; }
+.mono { font-family: "Geist Mono", monospace; font-size: 15px; color: #c8553d; }
 </style></head><body>
 
-<section class="s dark">
-  <p class="k">Scaler x Wispr Flow · India Runs on Voice · Livelihoods and small business</p>
-  <h1>Bol Khata · बोल खाता</h1>
-  <p style="font-size:32px;margin:0 0 30px">A khata you speak to. The trader says the order out loud, Bol Khata writes it, checks it, reads it back, and saves it only after he says "haan".</p>
-  <div class="q">"Sharma ji ko 40 drum, 1,400 ka ek, kal Eicher se bhejna, aadha udhaar."<br>"Sharma ji, 40 drum, total 56,000, 28,000 udhaar, kal Eicher se. Sahi hai?" "Haan." "Likh liya."</div>
-  <p>Team Code Rebels: Mohammed Amaan Khan (owner), Nadeem Ahmad, Mohd Sufiyan Naveed · Hyderabad, Telangana</p>
-  <div class="foot"><span>Working prototype: one command, docker compose up, no keys needed</span><span>1</span></div>
+<section class="s">
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata <span style="color:#757b84;font-weight:400">बोल खाता</span></div><span>Scaler x Wispr Flow · India Runs on Voice · Livelihoods and small business</span></div>
+  <p class="k">A khata you speak to</p>
+  <h1>The deal happens by voice.<br><em>Now the khata does too.</em></h1>
+  <p class="lead">A small trader says the order out loud right after the call. Bol Khata writes the entry, checks the name and the maths, reads it back, and saves it only after he says "haan". Hindi, Hinglish and English.</p>
+  <div class="chips"><span class="chip red">Live: bol-khata-v5bi.onrender.com</span><span class="chip">github.com/amaancoderx/bol-khata</span><span class="chip">docker compose up · no keys</span><span class="chip">Team Code Rebels</span></div>
+  <div class="grid4">
+    <div class="stat"><b>5 <em>s</em></b><span>to record an order by voice, instead of writing the khata at night</span></div>
+    <div class="stat"><b>0</b><span>entries saved without a spoken "haan"</span></div>
+    <div class="stat"><b>0</b><span>numbers guessed: missing details are asked for</span></div>
+    <div class="stat"><b>1 <em>cmd</em></b><span>to run it, with no API keys and no AI model in the money path</span></div>
+  </div>
+  <div class="foot"><span>Mohammed Amaan Khan · Nadeem Ahmad · Mohd Sufiyan Naveed · Hyderabad, Telangana</span><span>01 / 08</span></div>
 </section>
 
 <section class="s">
-  <p class="k">1 · The problem</p>
-  <h2>Orders are decided by voice, in 2 minute calls, and never written down properly</h2>
-  <div class="cols">
-    <ul>
-      <li>A wholesale trader takes dozens of order calls a day in Hindi or Hinglish, while serving customers at the counter.</li>
-      <li>Party, quantity, rate, truck and udhaar are agreed in one quick call. The khata is written at night from memory, if at all.</li>
-      <li>Result: wrong party billed, wrong truck booked, "maine 160 bola tha" fights with regular customers, and udhaar that nobody has time to chase.</li>
-    </ul>
-    <div>
-      <p><b>We saw it in real calls.</b> Our team recorded real trader calls (with consent). Speech-to-text wrote the truck "Eicher" as <b>"Aishwarya"</b>, and an order could have been 160 or 360 drums, and nobody could tell without going back to the call.</p>
-      <p><b>Why typing fails:</b> a trader with a phone on his ear and a customer at the counter will never type "Sharma ji 40 drum 1400" into an app. If it needs typing, it does not get used.</p>
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">The problem</p>
+  <h2>The order is agreed on a 2 minute call.<br><em>The khata is written at night, from memory.</em></h2>
+  <p>A real trader call, as the speech model wrote it:</p>
+  <p class="q">"Kal <s>Aishwarya</s> se bhejna... ek sau saath ya teen sau saath?"</p>
+  <p>The trader said <b>Eicher</b>, a truck. The order was 160 or 360 drums, and nobody could tell without going back to the call. We recorded these calls ourselves, with consent.</p>
+  <div class="rule"></div>
+  <div class="grid3">
+    <div class="col"><span class="n">01</span><h3>Wrong party billed</h3><p>Party, quantity, rate and truck are agreed while serving customers at the counter.</p></div>
+    <div class="col"><span class="n">02</span><h3>Fights with regular customers</h3><p>"Maine 160 bola tha." No record of what was said, so the trader loses money or the customer.</p></div>
+    <div class="col"><span class="n">03</span><h3>Udhaar that slips away</h3><p>Nobody has time to chase credit, so it piles up across dozens of parties.</p></div>
+  </div>
+  <div class="foot"><span>Typing fails here: a trader with a phone on his ear will never type "Sharma ji 40 drum 1400" into an app.</span><span>02 / 08</span></div>
+</section>
+
+<section class="s">
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <div style="display:flex;gap:56px;align-items:flex-start">
+    <div style="flex:1">
+      <p class="k">The solution: voice is the whole product</p>
+      <h2>Say it. Hear it back.<br><em>Say "haan".</em></h2>
+      <p class="q">"Sharma ji ko 40 drum, 1,400 ka ek, kal Eicher se bhejna, aadha udhaar."</p>
+      <p>"Sharma ji, 40 drum, total 56,000, 28,000 udhaar, kal Eicher se. <b>Sahi hai?</b>" &nbsp;"Nahi, 45 drum." &nbsp;"45 drum, total 63,000. Sahi hai?" &nbsp;"Haan." &nbsp;<b>Likh liya.</b></p>
+      <div class="rule"></div>
+      <div class="grid3" style="gap:24px">
+        <div class="col"><h3>Checked, never guessed</h3><p>Names and trucks matched by sound to his own list. Its own maths. Missing rate is asked for.</p></div>
+        <div class="col"><h3>Corrected by voice</h3><p>"Nahi, 45 drum" changes only that field. Corrections are learned for next time.</p></div>
+        <div class="col"><h3>The whole khata</h3><p>Dues per party, promises, WhatsApp reminders, the day's hisaab, undo.</p></div>
+      </div>
     </div>
+    <img class="shot" src="../docs/assets/readback.png" alt="Read-back card">
   </div>
-  <div class="foot"><span>Bol Khata · Code Rebels</span><span>2</span></div>
+  <div class="foot"><span>Built and working in the submitted prototype. Hindi in Devanagari or Latin script, Hinglish, English.</span><span>03 / 08</span></div>
 </section>
 
 <section class="s">
-  <p class="k">1 · The solution: voice is the whole product</p>
-  <h2>Say it, check it, hear it back, say "haan"</h2>
-  <div class="three">
-    <div class="box"><h3>1. Speak</h3><p>The trader taps the big mic and says the order, in Hindi, Hinglish or English. Spoken numbers work: dedh sau = 150, dhai hazaar = 2,500, lakh.</p></div>
-    <div class="box"><h3>2. Checked, never guessed</h3><p>Party and truck are matched by sound to his own list ("Aishwarya" becomes Eicher). The maths is its own: 40 x 1,400 = 56,000. A missing rate is asked for: "Rate kitna tha?"</p></div>
-    <div class="box"><h3>3. Read back, then saved</h3><p>It speaks the entry back and listens, hands free. "Haan" saves it. "Nahi, 45 drum" changes only that field. Corrections are learned for next time.</p></div>
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">How it works</p>
+  <h2>It writes an entry, <em>or it asks.</em></h2>
+  <div class="grid4" style="grid-template-columns:repeat(5,1fr);gap:22px;margin-top:20px">
+    <div class="col"><span class="n">01</span><h3 style="font:400 32px 'Instrument Serif',serif">Listen</h3><p>The mic hears Hindi, Hinglish or English. Words show live.</p></div>
+    <div class="col"><span class="n">02</span><h3 style="font:400 32px 'Instrument Serif',serif">Read</h3><p>Party, item, quantity, rate, truck, day, cash, udhaar. "Dedh sau" is 150, "dhai hazaar" 2,500.</p></div>
+    <div class="col"><span class="n">03</span><h3 style="font:400 32px 'Instrument Serif',serif">Check</h3><p>Names and trucks by sound against his list. Total = quantity x rate. Nothing invented.</p></div>
+    <div class="col"><span class="n">04</span><h3 style="font:400 32px 'Instrument Serif',serif">Confirm</h3><p>Reads it back aloud and listens again. Saves only on "haan".</p></div>
+    <div class="col"><span class="n">05</span><h3 style="font:400 32px 'Instrument Serif',serif">Learn</h3><p>A corrected name becomes an alias, right the next time.</p></div>
   </div>
-  <div class="three" style="margin-top:22px">
-    <div class="box"><h3>Dues by voice</h3><p>"Sharma ji ka kitna baaki hai?" gives the amount and since when, then offers a polite Hindi WhatsApp reminder.</p></div>
-    <div class="box"><h3>Promises</h3><p>"Sharma ji ne parso dene bola" saves the date and shows it with his dues.</p></div>
-    <div class="box"><h3>End of day</h3><p>"Aaj ka hisaab" speaks sales, cash, new udhaar and total owed. "Pichla wala hatao" undoes the last entry.</p></div>
-  </div>
-  <div class="foot"><span>Built and working in the submitted prototype</span><span>3</span></div>
+  <div class="rule"></div>
+  <p class="q"><s>Aishwarya</s> · sounds like a truck in his list → written <u>Eicher</u>. &nbsp; "Sharma ji <i>ya</i> Verma ji?" → asked, not guessed. &nbsp; 40 x 1,400 → 56,000, said 50,000 → caught.</p>
+  <div class="foot"><span>Deterministic code, not a language model: the same words always give the same entry. 8 automated tests cover numbers, names, checks and corrections.</span><span>04 / 08</span></div>
 </section>
 
 <section class="s">
-  <p class="k">2 · Who it is for, and how many</p>
-  <h2>Every shop that runs on phone orders and a paper khata</h2>
-  <div class="three">
-    <div class="box"><span class="big">1 crore+</span><p>kirana stores in India, most still on a paper khata or on memory.</p></div>
-    <div class="box"><span class="big">Lakhs</span><p>of small wholesale traders in steel, tiles, cement, hardware and grocery, mostly in tier 2 and 3 towns, who take orders by phone.</p></div>
-    <div class="box"><span class="big">1 lakh</span><p>shops is just 1 percent of kirana stores: our first meaningful target.</p></div>
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">Who it is for, and how many</p>
+  <h2>Every shop that runs on phone orders<br><em>and a paper khata.</em></h2>
+  <div class="grid3" style="margin-top:10px">
+    <div class="stat"><b>1 <em>crore+</em></b><span>kirana stores in India, most still on a paper khata or on memory</span></div>
+    <div class="stat"><b>Lakhs</b><span>of wholesale traders in steel, tiles, cement, hardware and grocery, mostly in tier 2 and 3 towns</span></div>
+    <div class="stat"><b>1 <em>lakh</em></b><span>shops is just 1 percent of kirana stores: our first meaningful target</span></div>
   </div>
-  <ul style="margin-top:24px">
-    <li><b>First users:</b> wholesale traders aged 25 to 65 who speak Hindi and Hinglish and are not comfortable typing. Our team comes from these families in Hyderabad.</li>
-    <li><b>They also benefit:</b> their regular customers, who get the right goods, the right bill and the right truck, and fewer disputes.</li>
-    <li><b>Next languages:</b> Telugu, Tamil, Kannada, Marathi, the same flow with the same checks.</li>
-  </ul>
-  <div class="foot"><span>Market figures are widely cited industry estimates</span><span>4</span></div>
+  <div class="rule"></div>
+  <div class="grid3">
+    <div class="col"><h3>First users</h3><p>Wholesale traders aged 25 to 65 who speak Hindi or Hinglish and avoid typing. Our team's families deal with them in Hyderabad.</p></div>
+    <div class="col"><h3>They benefit too</h3><p>Their regular customers: the right goods, the right bill, the right truck, and fewer disputes.</p></div>
+    <div class="col"><h3>How often it hurts</h3><p>Dozens of order calls a day. One wrong entry on a big order can wipe out its margin.</p></div>
+  </div>
+  <div class="foot"><span>Market figures are widely cited industry estimates.</span><span>05 / 08</span></div>
 </section>
 
 <section class="s">
-  <p class="k">3 · What it depends on, and what if it gets costly or stops</p>
-  <h2 style="font-size:32px;margin-bottom:14px">No AI model in the money path: the parsing and checks are our own code</h2>
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">What it depends on, and what if it gets costly or stops</p>
+  <h2>No AI bill per entry. <em>No single point of failure.</em></h2>
   <table>
     <tr><th>Dependency</th><th>What it does</th><th>Cost today</th><th>If it gets costly or stops</th></tr>
-    <tr><td>Browser speech recognition (Chrome, en-IN and hi-IN)</td><td>Live speech to text</td><td>Free</td><td>Switch to Sarvam or Bhashini speech-to-text through our existing /api/transcribe route; typing always works as a fallback</td></tr>
-    <tr><td>Browser speech output</td><td>Reads the entry back</td><td>Free, on device</td><td>Any Indian-language text-to-speech; the read-back is plain text we generate</td></tr>
-    <tr><td>Sarvam speech-to-text (optional)</td><td>Transcribes forwarded call recordings</td><td>Paid per audio minute, off by default</td><td>Bhashini (Government of India) or an on-device Whisper model; the app runs fine without it ("key not set")</td></tr>
-    <tr><td>WhatsApp click-to-chat link</td><td>Sends the dues reminder from the trader's own WhatsApp</td><td>Free, no API account</td><td>SMS link or a plain call reminder</td></tr>
-    <tr><td>Hosting</td><td>One small Node server and a JSON file per shop</td><td>A few hundred rupees a month for many shops</td><td>Runs anywhere Docker runs, even on a shop PC</td></tr>
+    <tr><td><b>Browser speech recognition</b> (Chrome, en-IN and hi-IN)</td><td>Live speech to text</td><td>Free</td><td>Sarvam or Bhashini speech-to-text through our existing /api/transcribe route; typing always works</td></tr>
+    <tr><td><b>Browser speech output</b></td><td>Reads the entry back</td><td>Free, on device</td><td>Any Indian-language text-to-speech; the read-back is plain text we generate</td></tr>
+    <tr><td><b>Sarvam speech-to-text</b> (optional)</td><td>Forwarded call recordings</td><td>Per audio minute, off by default</td><td>Bhashini (Government of India) or on-device Whisper; without a key the app says "key not set" and runs</td></tr>
+    <tr><td><b>WhatsApp click-to-chat</b></td><td>Dues reminders from his own WhatsApp</td><td>Free, no API account</td><td>SMS link or a call reminder</td></tr>
+    <tr><td><b>Hosting</b></td><td>One small Node server, one JSON khata per shop</td><td>A few hundred rupees a month for many shops</td><td>Runs anywhere Docker runs, even a shop PC</td></tr>
   </table>
-  <p style="font-size:17px;margin-top:10px">Because the order parsing, name matching and maths are deterministic code, there is no per-entry AI bill and no risk of a model inventing a number. The same words always give the same entry.</p>
-  <div class="foot"><span>Bol Khata · Code Rebels</span><span>5</span></div>
+  <div class="foot"><span>Order parsing, name matching and maths are our own code, so no model can invent a number and there is no per-entry AI cost.</span><span>06 / 08</span></div>
 </section>
 
 <section class="s">
-  <p class="k">4 · Launch plan: how we reach the first users and grow</p>
-  <h2>Start in one bazaar, spread through the reminders themselves</h2>
-  <div class="cols">
-    <div>
-      <ul>
-        <li><b>Weeks 1 to 4:</b> a pilot with 20 traders in Hyderabad wholesale markets, starting with the traders our families already deal with. We set it up in person in 10 minutes: shop name, parties by voice.</li>
-        <li><b>Measure against their own khata:</b> at least 90 percent of phone orders recorded the same day, 95 percent saved with no later correction, billing disputes down by half, udhaar recovered within 30 days up by 20 percent, 15 of 20 still using it daily in week 4.</li>
-        <li><b>Months 2 to 6:</b> one market at a time through trader associations and distributors, who want their retailers to keep clean records.</li>
-      </ul>
-    </div>
-    <div>
-      <ul>
-        <li><b>Built-in growth loop:</b> every WhatsApp reminder reaches another trader. The party receiving it is often a shopkeeper too, with the same problem.</li>
-        <li><b>Pricing:</b> free for the first 50 entries a month; about 99 rupees a month after that, less than one lost order.</li>
-        <li><b>Next:</b> Telugu and Tamil, forwarded call recordings, stock that updates with every order, and a GST-ready bill from the same spoken entry.</li>
-        <li><b>Main risk, stated honestly:</b> trust. One wrong amount and a trader goes back to paper. That is why nothing is saved without his "haan", every number is read back, and the original words are kept.</li>
-      </ul>
-    </div>
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">Launch plan</p>
+  <h2>Start in one bazaar. <em>Spread through the reminders.</em></h2>
+  <div class="grid3">
+    <div class="col"><span class="n">WEEKS 1 TO 4</span><h3>Pilot with 20 traders</h3><p>Hyderabad wholesale markets, starting with traders our families already deal with. Set up in person in 10 minutes.</p></div>
+    <div class="col"><span class="n">MONTHS 2 TO 6</span><h3>One market at a time</h3><p>Through trader associations and distributors, who want their retailers to keep clean records.</p></div>
+    <div class="col"><span class="n">BUILT-IN GROWTH</span><h3>Every reminder is a referral</h3><p>A WhatsApp reminder reaches another shopkeeper with the same problem. Free for 50 entries a month, then about 99 rupees.</p></div>
   </div>
-  <div class="foot"><span>Bol Khata · Code Rebels</span><span>6</span></div>
+  <div class="rule"></div>
+  <p style="font-size:18px"><b>How we will know it works</b>, measured against their own khata: at least 90 percent of phone orders recorded the same day · 95 percent saved with no later correction · billing disputes down by half · udhaar recovered in 30 days up 20 percent · 15 of 20 still using it daily in week 4.</p>
+  <p style="font-size:18px"><b>Main risk, stated honestly:</b> trust. One wrong amount and a trader goes back to paper. That is why nothing is saved without his "haan", every number is read back, and the original words are kept.</p>
+  <div class="foot"><span>Next: Telugu and Tamil, forwarded call recordings, stock that updates with every order, GST-ready bills.</span><span>07 / 08</span></div>
 </section>
 
-<section class="s dark">
-  <p class="k">The working prototype</p>
-  <h2 style="font-size:46px">One core flow, end to end, by voice</h2>
-  <ul>
-    <li>Speak an order, get a checked entry, hear it back, say "haan", see it in today's khata and in dues.</li>
-    <li>Correct by voice ("nahi, 45 drum"), ask dues ("Sharma ji ka kitna baaki hai?"), send a WhatsApp reminder, record a promise, hear the day's hisaab, undo.</li>
-    <li>Hindi in Devanagari or Latin script, Hinglish and English. Sound-alike names and misheard trucks are matched to the trader's own lists.</li>
-    <li>Runs with one command: <b>docker compose up --build</b>, then http://localhost:3000. No keys, no .env. Tested: 8 automated tests on the parser and checks.</li>
-  </ul>
-  <p style="margin-top:26px;font-size:28px"><b>The deal already happens by voice. Bol Khata makes sure it also gets written down.</b></p>
-  <div class="foot"><span>Team Code Rebels · Hyderabad</span><span>7</span></div>
+<section class="s">
+  <div class="top"><div class="brand"><b>₹</b>Bol Khata</div><span>Code Rebels · Bol Khata</span></div>
+  <p class="k">What we built, and where to try it</p>
+  <h2>One core flow, end to end, by voice.<br><em>Working today.</em></h2>
+  <div class="grid3">
+    <div class="col"><h3>The prototype</h3><p>Speak an order, get a checked entry, hear it back, correct it, save on "haan". Dues, promises, WhatsApp reminders, the day's hisaab, undo.</p></div>
+    <div class="col"><h3>Built to run anywhere</h3><p>docker compose up, port 3000, no keys and no .env. Node with zero dependencies. About 1,150 lines of our own code, 8 tests.</p></div>
+    <div class="col"><h3>Why it wins trust</h3><p>Every entry keeps the words it came from. Corrections are logged, never overwritten. Same words, same entry, every time.</p></div>
+  </div>
+  <div class="rule"></div>
+  <div class="grid3">
+    <div class="col"><span class="n">LIVE DEMO</span><p class="mono">bol-khata-v5bi.onrender.com</p></div>
+    <div class="col"><span class="n">SOURCE CODE AND README</span><p class="mono">github.com/amaancoderx/bol-khata</p></div>
+    <div class="col"><span class="n">TEAM CODE REBELS</span><p class="mono">amaan.coderx@gmail.com</p></div>
+  </div>
+  <div class="foot"><span>Built by Team Code Rebels for Scaler x Wispr Flow, India Runs on Voice.</span><span>08 / 08</span></div>
 </section>
 
 </body></html>
