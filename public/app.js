@@ -87,8 +87,8 @@ async function say(text) {
   }
 }
 
-function field(label, value, missing, sub) {
-  return `<div class="f ${missing ? "missing" : ""}"><small>${label}</small><b>${value ?? "?"}</b>${sub ? `<div class="heardas">${sub}</div>` : ""}</div>`;
+function field(label, value, missing, sub, kind) {
+  return `<div class="f ${missing ? "missing" : sub ? "fixed" : kind || ""}"><small>${label}</small><b>${value ?? "?"}</b>${sub ? `<div class="heardas">${sub}</div>` : ""}</div>`;
 }
 
 function show(out) {
@@ -104,8 +104,8 @@ function show(out) {
       <div class="party ${miss.has("party") ? "f missing" : ""}">${d.party || (d.partyOptions && d.partyOptions.length ? d.partyOptions.join(" / ") + "?" : "Party?")}</div>
       ${partySub ? `<div class="heardas">${partySub}</div>` : ""}
       <div class="grid">
-        ${field("Maal · Quantity", d.quantity != null ? `${d.quantity.toLocaleString("en-IN")} ${d.unit || ""}${d.item ? " " + d.item : ""}` : null, miss.has("quantity"))}
-        ${field("Rate", d.rate != null ? rupee(d.rate) : null, miss.has("rate"))}
+        ${field("Maal · Quantity", d.quantity != null ? `${d.quantity.toLocaleString("en-IN")} ${d.unit || ""}${d.item ? " " + d.item : ""}` : null, miss.has("quantity"), "", "num")}
+        ${field("Rate", d.rate != null ? rupee(d.rate) : null, miss.has("rate"), "", "num")}
         ${field("Gaadi · Transport", d.transport || "-", false, truckSub)}
         ${field("Kab · Delivery", d.deliveryWord || "-", false)}
         ${field("Cash", d.paid != null ? rupee(d.paid) : "-", false)}

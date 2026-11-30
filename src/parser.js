@@ -303,7 +303,7 @@ function check(entry) {
     if (e.credit == null && e.paid == null) { e.paid = e.total; e.credit = 0; }
     if (e.credit > e.total) issues.push({ field: "credit", ask: `Udhaar ${fmt(e.credit)} total ${fmt(e.total)} se zyada hai. Kitna udhaar hai?` });
   }
-  if (!e.party) issues.push({ field: "party", ask: e.partyOptions && e.partyOptions.length > 1 ? `${e.partyOptions.slice(0, 2).join(" ya ")}?` : e.partyHeard ? `${titleCase(e.partyHeard)} naya party hai? Naam ek baar phir boliye.` : "Kis party ka order hai?" });
+  if (!e.party) issues.push({ field: "party", ask: e.partyOptions && e.partyOptions.length > 1 ? `${e.partyOptions.slice(0, 2).join(" ya ")}?` : e.partyHeard ? `${titleCase(e.partyHeard)} naya party hai? Haan boliye, ya sahi naam boliye.` : "Kis party ka order hai?" });
   if (e.quantity == null) issues.push({ field: "quantity", ask: "Kitna maal? Quantity boliye." });
   if (e.rate == null && e.totalSaid == null) issues.push({ field: "rate", ask: "Rate kitna tha?" });
   return { entry: e, issues };
