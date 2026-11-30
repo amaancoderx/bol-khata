@@ -1,0 +1,12 @@
+{
+  "name": "bol-khata",
+  "version": "1.0.0",
+  "description": "Bol Khata: a khata you speak to. Voice-first ledger for Indian traders, in Hindi, Hinglish and English.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

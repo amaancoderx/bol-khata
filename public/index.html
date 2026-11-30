@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f5132" />
+  <title>Bol Khata · बोल खाता</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">₹</span><div><b>Bol Khata</b><small>बोल खाता · bolke likho</small></div></div>
+    <button id="lang" class="chip" title="Recognition language">EN-IN</button>
+  </header>
+
+  <main>
+    <section class="today" id="today">
+      <div><small>Aaj ki bikri<br><i>Today's sales</i></small><b id="sales">₹0</b></div>
+      <div><small>Cash mila<br><i>Cash</i></small><b id="cash">₹0</b></div>
+      <div><small>Bazaar mein baaki<br><i>Owed to you</i></small><b id="owed">₹0</b></div>
+    </section>
+
+    <section class="talk">
+      <p id="hint" class="hint">Mic dabaiye aur order boliye<br><i>Tap the mic and say the order</i></p>
+      <p id="heard" class="heard" aria-live="polite"></p>
+      <button id="mic" class="mic" aria-label="Bol ke likho (tap to speak)"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg></button>
+      <p id="reply" class="reply" aria-live="assertive"></p>
+      <div id="card" class="card hidden"></div>
+      <div id="actions" class="actions hidden">
+        <button id="yes" class="btn yes">Haan, likho</button>
+        <button id="no" class="btn no">Nahi</button>
+      </div>
+      <a id="wa" class="btn wa hidden" target="_blank" rel="noopener">WhatsApp pe bhejo</a>
+      <details class="type">
+        <summary>Shor zyada hai? Likh ke boliye · <i>Too noisy? Type it</i></summary>
+        <form id="typed"><input id="text" autocomplete="off" placeholder="Sharma ji ko 40 drum, 1,400 ka ek, aadha udhaar" /><button class="btn">Bhejo</button></form>
+      </details>
+      <div class="try">
+        <small>Bol ke dekhiye · <i>Try saying</i></small>
+        <button class="say">Sharma ji ko 40 drum, 1,400 ka ek, kal Eicher se bhejna, aadha udhaar</button>
+        <button class="say">Sharma ji ka kitna baaki hai?</button>
+        <button class="say">Aaj ka hisaab</button>
+        <button class="say">Pichla wala hatao</button>
+      </div>
+    </section>
+
+    <section class="lists">
+      <div class="panel"><h2>Baaki · <i>Dues</i></h2><ul id="dues" class="rows"><li class="empty">Kisi ka kuch baaki nahi</li></ul></div>
+      <div class="panel"><h2>Aaj ki entries · <i>Today</i></h2><ul id="entries" class="rows"><li class="empty">Abhi koi entry nahi</li></ul></div>
+    </section>
+  </main>
+
+  <footer>Har entry tabhi likhi jaati hai jab aap "haan" bolte hain. · Nothing is saved without your yes.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
