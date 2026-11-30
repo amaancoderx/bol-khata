@@ -102,7 +102,8 @@ function turn(text, state = { mode: "idle" }) {
       if (p) {
         const row = rows.find((r) => r.party === p.name);
         if (!row) return { reply: `${p.name} ka kuch baaki nahi hai.`, state: { mode: "idle" }, dues: rows };
-        const days = Math.max(0, Math.round((Date.now() - new Date(row.oldest).getTime()) / 86400000));
+        // Whole days between the oldest unpaid entry and today (same day = "aaj ka").
+        const days = Math.max(0, Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(row.oldest)) / 86400000));
         const promise = row.promise ? ` ${row.promise} ko dene bola tha.` : "";
         return { reply: `${p.name} ka ${P.fmt(row.due)} baaki hai, ${days ? days + " din se" : "aaj ka"}.${promise} WhatsApp pe yaad dilaun?`, state: { mode: "remind", party: p.name, amount: row.due }, dues: rows };
       }
