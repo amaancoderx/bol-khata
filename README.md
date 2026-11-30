@@ -13,6 +13,7 @@
     <br />
 </div>
 
+[![Live demo](https://img.shields.io/badge/live-bol--khata--v5bi.onrender.com-157a42?style=flat-square&logo=render&logoColor=white)](https://bol-khata-v5bi.onrender.com)
 [![Run locally](https://img.shields.io/badge/run-docker%20compose%20up-c8553d?style=flat-square&logo=docker&logoColor=white)](#run-it-one-command-no-keys)
 [![No keys](https://img.shields.io/badge/API%20keys-none%20needed-c8553d?style=flat-square)](#run-it-one-command-no-keys)
 [![Hackathon](https://img.shields.io/badge/Scaler%20x%20Wispr%20Flow-India%20Runs%20on%20Voice-24292f?style=flat-square)](#why-voice-comes-first)
@@ -25,7 +26,7 @@
 
 # Bol Khata (बोल खाता)
 
-**[Run it in 2 minutes, no keys](#run-it-one-command-no-keys)** · **[Pitch deck (PDF)](deck/Bol_Khata_Pitch_Deck_Code_Rebels.pdf)** · **[How it checks every entry](#how-it-checks-never-guesses)**
+**[Try it live](https://bol-khata-v5bi.onrender.com)** · **[Run it in 2 minutes, no keys](#run-it-one-command-no-keys)** · **[Pitch deck (PDF)](deck/Bol_Khata_Pitch_Deck_Code_Rebels.pdf)** · **[How it checks every entry](#how-it-checks-never-guesses)**
 
 A small wholesale trader takes dozens of order calls a day, in Hindi or Hinglish, while serving customers at the counter. The party, quantity, rate, truck and udhaar are agreed in a 2 minute call, and the khata is written at night from memory, if at all. The wrong party gets billed, the wrong truck shows up, and udhaar slips away.
 
@@ -56,7 +57,9 @@ cd bol-khata
 docker compose up --build
 ```
 
-Open **http://localhost:3000** in **Chrome**, allow the microphone, tap the mic and speak. Or press the space bar.
+Live: **https://bol-khata-v5bi.onrender.com** (open in Chrome, allow the mic; the free server may take about 50 seconds to wake up the first time).
+
+Locally: open **http://localhost:3000** in **Chrome**, allow the microphone, tap the mic and speak. Or press the space bar.
 
 - No `.env` and no API keys are needed. Live speech uses the browser's own speech recognition, and the read-back uses the browser's own voice.
 - Data is kept in a Docker volume, so the khata survives restarts.
