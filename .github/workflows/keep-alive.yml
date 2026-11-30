@@ -1,0 +1,21 @@
+# Keeps the free Render demo awake while it is being judged: Render's free plan sleeps after 15 minutes idle.
+name: keep-alive
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Ping the live demo
+        run: |
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 https://bol-khata-v5bi.onrender.com/health) && echo "health $code" && [ "$code" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "demo did not answer"
+          exit 1
