@@ -13,6 +13,7 @@
     <br />
 </div>
 
+[![Demo video](https://img.shields.io/badge/demo-watch%20the%20video%20(1%3A58)-c8553d?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/p2YLIR54YhI)
 [![Live demo](https://img.shields.io/badge/live-bol--khata--v5bi.onrender.com-157a42?style=flat-square&logo=render&logoColor=white)](https://bol-khata-v5bi.onrender.com)
 [![Run locally](https://img.shields.io/badge/run-docker%20compose%20up-c8553d?style=flat-square&logo=docker&logoColor=white)](#run-it-one-command-no-keys)
 [![No keys](https://img.shields.io/badge/API%20keys-none%20needed-c8553d?style=flat-square)](#run-it-one-command-no-keys)
@@ -26,7 +27,7 @@
 
 # Bol Khata (बोल खाता)
 
-**[Try it live](https://bol-khata-v5bi.onrender.com)** · **[Run it in 2 minutes, no keys](#run-it-one-command-no-keys)** · **[Pitch deck (PDF)](deck/Bol_Khata_Pitch_Deck_Code_Rebels.pdf)** · **[How it checks every entry](#how-it-checks-never-guesses)**
+**[Watch the demo (1:58)](https://youtu.be/p2YLIR54YhI)** · **[Try it live](https://bol-khata-v5bi.onrender.com)** · **[Run it in 2 minutes, no keys](#run-it-one-command-no-keys)** · **[Pitch deck (PDF)](deck/Bol_Khata_Pitch_Deck_Code_Rebels.pdf)** · **[How it checks every entry](#how-it-checks-never-guesses)**
 
 A small wholesale trader takes dozens of order calls a day, in Hindi or Hinglish, while serving customers at the counter. The party, quantity, rate, truck and udhaar are agreed in a 2 minute call, and the khata is written at night from memory, if at all. The wrong party gets billed, the wrong truck shows up, and udhaar slips away.
 
