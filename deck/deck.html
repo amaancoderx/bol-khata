@@ -33,6 +33,7 @@ td b { color: #15171a; }
 .foot { position: absolute; bottom: 22px; left: 70px; right: 70px; font-size: 13px; color: #757b84; display: flex; justify-content: space-between; }
 .shot { width: 300px; border-radius: 18px; box-shadow: 0 18px 50px rgba(21,23,26,.12); border: 1px solid #e6e3dd; }
 .mono { font-family: "Geist Mono", monospace; font-size: 15px; color: #c8553d; }
+a { color: inherit; text-decoration: none; } .chip a, .mono a { color: inherit; } a.ul { border-bottom: 1px solid currentColor; }
 </style></head><body>
 
 <section class="s">
@@ -40,7 +41,7 @@ td b { color: #15171a; }
   <p class="k">A khata you speak to</p>
   <h1>The deal happens by voice.<br><em>Now the khata does too.</em></h1>
   <p class="lead">A small trader says the order out loud right after the call. Bol Khata writes the entry, checks the name and the maths, reads it back, and saves it only after he says "haan". Hindi, Hinglish and English.</p>
-  <div class="chips"><span class="chip red">Live: bol-khata-v5bi.onrender.com</span><span class="chip">github.com/amaancoderx/bol-khata</span><span class="chip">docker compose up · no keys</span><span class="chip">Team Code Rebels</span></div>
+  <div class="chips"><a class="chip red" href="https://bol-khata-v5bi.onrender.com">Live: bol-khata-v5bi.onrender.com</a><a class="chip" href="https://github.com/amaancoderx/bol-khata">github.com/amaancoderx/bol-khata</a><span class="chip">docker compose up · no keys</span><span class="chip">Team Code Rebels</span></div>
   <div class="grid4">
     <div class="stat"><b>5 <em>s</em></b><span>to record an order by voice, instead of writing the khata at night</span></div>
     <div class="stat"><b>0</b><span>entries saved without a spoken "haan"</span></div>
@@ -160,12 +161,17 @@ td b { color: #15171a; }
     <div class="col"><h3>Why it wins trust</h3><p>Every entry keeps the words it came from. Corrections are logged, never overwritten. Same words, same entry, every time.</p></div>
   </div>
   <div class="rule"></div>
-  <div class="grid3">
-    <div class="col"><span class="n">LIVE DEMO</span><p class="mono">bol-khata-v5bi.onrender.com</p></div>
-    <div class="col"><span class="n">SOURCE CODE AND README</span><p class="mono">github.com/amaancoderx/bol-khata</p></div>
-    <div class="col"><span class="n">TEAM CODE REBELS</span><p class="mono">amaan.coderx@gmail.com</p></div>
+  <div class="grid4" style="grid-template-columns:1fr 1fr 1.25fr">
+    <div class="col"><span class="n">LIVE DEMO</span><p class="mono"><a class="ul" href="https://bol-khata-v5bi.onrender.com">bol-khata-v5bi.onrender.com</a></p>
+      <span class="n" style="margin-top:12px">SOURCE CODE AND README</span><p class="mono"><a class="ul" href="https://github.com/amaancoderx/bol-khata">github.com/amaancoderx/bol-khata</a></p></div>
+    <div class="col"><span class="n">CONTACT</span><p class="mono"><a class="ul" href="mailto:amaan.coderx@gmail.com">amaan.coderx@gmail.com</a></p>
+      <span class="n" style="margin-top:12px">TEAM LEAD</span><p class="mono"><a class="ul" href="https://www.linkedin.com/in/amaan-khan-x/">linkedin.com/in/amaan-khan-x</a></p></div>
+    <div class="col"><span class="n">TEAM CODE REBELS · HYDERABAD</span>
+      <p style="font-size:16px;margin:0 0 4px"><b>Mohammed Amaan Khan</b> · team lead, product and engineering. Built CRIS, Woxsen's AI placement platform, and Parakh, a voice-AI check for Hindi trader calls. <a class="ul" href="https://amaankhan.xyz">amaankhan.xyz</a></p>
+      <p style="font-size:16px;margin:0 0 4px"><b>Nadeem Ahmad</b> · engineering and testing</p>
+      <p style="font-size:16px;margin:0"><b>Mohd Sufiyan Naveed</b> · engineering and trader pilot</p></div>
   </div>
-  <div class="foot"><span>Built by Team Code Rebels for Scaler x Wispr Flow, India Runs on Voice.</span><span>08 / 08</span></div>
+  <div class="foot"><span>Built by Team Code Rebels for Scaler x Wispr Flow, India Runs on Voice. Demo video, code and live link stay public until results.</span><span>08 / 08</span></div>
 </section>
 
 </body></html>
